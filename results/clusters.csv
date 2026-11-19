@@ -1,0 +1,4 @@
+cluster,n,pct_white,avg_quality,pct_high,alcohol,volatile_acidity,residual_sugar,total_sulfur_dioxide,chlorides,sulphates
+0,1424.0,99.719,5.562,7.584,9.619,0.287,10.656,171.251,0.054,0.493
+1,2542.0,97.994,6.045,28.914,11.179,0.274,3.239,117.309,0.041,0.49
+2,1354.0,3.693,5.573,12.26,10.345,0.537,2.548,48.005,0.09,0.657

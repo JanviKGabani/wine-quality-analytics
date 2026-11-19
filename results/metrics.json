@@ -1,0 +1,24 @@
+{
+  "n_loaded": 6497,
+  "n_clean": 5320,
+  "duplicates_removed": 1177,
+  "r2": 0.306,
+  "r2_adj": 0.304,
+  "tree_recall_high": 0.73,
+  "tree_precision_high": 0.37,
+  "tree_rules": "|--- alcohol <= 10.62\n|   |--- volatile_acidity <= 0.21\n|   |   |--- citric_acid <= 0.23\n|   |   |   |--- class: 0\n|   |   |--- citric_acid >  0.23\n|   |   |   |--- class: 0\n|   |--- volatile_acidity >  0.21\n|   |   |--- alcohol <= 10.15\n|   |   |   |--- class: 0\n|   |   |--- alcohol >  10.15\n|   |   |   |--- class: 0\n|--- alcohol >  10.62\n|   |--- alcohol <= 11.67\n|   |   |--- volatile_acidity <= 0.48\n|   |   |   |--- class: 1\n|   |   |--- volatile_acidity >  0.48\n|   |   |   |--- class: 0\n|   |--- alcohol >  11.67\n|   |   |--- volatile_acidity <= 0.57\n|   |   |   |--- class: 1\n|   |   |--- volatile_acidity >  0.57\n|   |   |   |--- class: 0\n",
+  "top_drivers": [
+    [
+      "alcohol",
+      0.402
+    ],
+    [
+      "volatile_acidity",
+      -0.237
+    ],
+    [
+      "free_sulfur_dioxide",
+      0.115
+    ]
+  ]
+}

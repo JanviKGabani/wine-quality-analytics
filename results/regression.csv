@@ -1,0 +1,13 @@
+,coef_per_1SD,p_value
+const,5.881,0.0
+fixed_acidity,-0.008,0.614
+volatile_acidity,-0.237,0.0
+citric_acid,0.013,0.303
+residual_sugar,0.073,0.0
+chlorides,-0.042,0.001
+free_sulfur_dioxide,0.115,0.0
+total_sulfur_dioxide,-0.106,0.0
+pH,0.037,0.004
+sulphates,0.092,0.0
+alcohol,0.402,0.0
+is_white,-0.114,0.027
